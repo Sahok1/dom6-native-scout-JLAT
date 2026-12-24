@@ -23,7 +23,7 @@ Temporary viewer-only records used to display serialized units are created and r
 
 ## Compatibility and warning
 
-- Supported target: **Dominions 6.40 x64 only**.
+- Supported version: **Dominions 6.40 x64**.
 - The DLL checks the executable's PE timestamp and image size before installing hooks. Other game versions are rejected.
 - This is not an official Illwinter modding API. A game update can make the mod incompatible.
 - Back up your files and saved games before installation.
