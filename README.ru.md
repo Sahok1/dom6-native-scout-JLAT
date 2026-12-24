@@ -1,4 +1,4 @@
-# Dominions 6 Native Scout
+# Dominions 6 Native Scout (Just Look At Them!)
 
 [English](README.md) | **Русский**
 
