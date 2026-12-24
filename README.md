@@ -80,7 +80,7 @@ To uninstall, close the game, remove the proxy `zlib1.dll`, and rename `zlib1_or
 
 ## Controls
 
-- **Grave/Backtick (`)**, usually left of `1`: open or close the army panel.
+- **Grave/Backtick** **"`"**, usually left of "1": open or close the army panel.
 - **Esc**: close the panel or leave Formation.
 - **Click a unit card**: open its native details window.
 - **Formation**: open the read-only Formation view.
